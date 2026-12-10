@@ -1,0 +1,160 @@
+{
+  "project": "多关卡 3D 翻新模型库（Blender 5.3 精建）",
+  "updatedAt": "2026-12-10",
+  "assemblies": [
+    {
+      "id": "assembly_spotlight",
+      "name": "大型手提探照手电（电子内核 · 13 件互锁）",
+      "shortName": "手提探照手电（电子内核）",
+      "source": "Blender 5.3 精建",
+      "sourceType": "blender",
+      "note": "内置全长恒流驱动绿色主板（主控 IC、MOSFET、铜绕环形电感、双电解电容）、带散热片 4 芯 LED 铝基板、双节 18650 串联电池组与尾部 BMS 充电板，拖动金色进度条观察内外逐层展开",
+      "defaultCam": [4.55, 2.95, 4.85],
+      "parts": [
+        { "id": "innerFrame", "label": "恒流驱动主板与骨架", "glb": "/models/spotlight/innerFrame.glb", "explode": [0, 0, 0] },
+        { "id": "shellRight", "label": "右侧主外壳（含红铭牌）", "glb": "/models/spotlight/shellRight.glb", "explode": [0, 0, -0.92] },
+        { "id": "shellLeft", "label": "左侧主外壳（含红铭牌）", "glb": "/models/spotlight/shellLeft.glb", "explode": [0, 0, 0.92] },
+        { "id": "headShroud", "label": "头部散热外壳", "glb": "/models/spotlight/headShroud.glb", "explode": [-0.52, 0, 0] },
+        { "id": "ledBoard", "label": "4 芯 LED 与铝散热片", "glb": "/models/spotlight/ledBoard.glb", "explode": [-0.90, 0, 0] },
+        { "id": "reflectorCup", "label": "抛物面反光碗", "glb": "/models/spotlight/reflectorCup.glb", "explode": [-1.28, 0, 0] },
+        { "id": "frontLens", "label": "钢化前玻璃", "glb": "/models/spotlight/frontLens.glb", "explode": [-1.64, 0, 0] },
+        { "id": "redBezel", "label": "红色齿纹前灯圈（4 孔）", "glb": "/models/spotlight/redBezel.glb", "explode": [-2.05, 0, 0] },
+        { "id": "topHandle", "label": "顶部手提握把（含红开关）", "glb": "/models/spotlight/topHandle.glb", "explode": [0, 0.92, 0] },
+        { "id": "driverBoard", "label": "尾部 BMS 充电保护板", "glb": "/models/spotlight/driverBoard.glb", "explode": [0.74, 0, 0] },
+        { "id": "rearCap", "label": "尾部充电口后盖", "glb": "/models/spotlight/rearCap.glb", "explode": [1.36, 0, 0] },
+        { "id": "batteryPack", "label": "双节 18650 串联电池组", "glb": "/models/spotlight/batteryPack.glb", "explode": [0, -0.76, 0] },
+        { "id": "batteryCover", "label": "底部 4 孔电池仓盖", "glb": "/models/spotlight/batteryCover.glb", "explode": [0, -1.36, 0] }
+      ]
+    },
+    {
+      "id": "assembly_dslr",
+      "name": "佳能风格单反相机（完全拆解 · 18 件真实结构）",
+      "shortName": "复古单反相机（18件真实拆解）",
+      "source": "Blender 5.3 精建",
+      "sourceType": "blender",
+      "note": "严格对照 B 站佳能单反完全拆解视频：镜头适度拆为 3 件（前镜片/变焦筒/后卡口与电子触点），机身完整拆出前壳、机顶闪光盖、独立 LCD 屏、后盖、DIGIC 主板、CMOS 金属压框、CMOS 模组、快门帘幕、45° 反光板、五棱镜与对焦屏、侧置马达齿轮箱、高压闪光电源板、镁合金骨架与电池",
+      "defaultCam": [4.95, 3.05, 5.15],
+      "parts": [
+        { "id": "mirrorBoxChassis", "label": "镁合金核心骨架与卡口", "glb": "/models/dslr/mirrorBoxChassis.glb", "explode": [0, 0, 0] },
+        { "id": "reflexMirrorBox", "label": "45° 反光板与对焦副镜", "glb": "/models/dslr/reflexMirrorBox.glb", "explode": [0, 0, 0.54] },
+        { "id": "frontShell", "label": "前脸蒙皮与握柄外壳", "glb": "/models/dslr/frontShell.glb", "explode": [0, 0, 1.05] },
+        { "id": "lensMountGroup", "label": "镜头后卡口与电子触点", "glb": "/models/dslr/lensMountGroup.glb", "explode": [0, 0, 1.56] },
+        { "id": "lensBarrel", "label": "24 齿红圈变焦镜筒", "glb": "/models/dslr/lensBarrel.glb", "explode": [0, 0, 2.08] },
+        { "id": "lensFrontGlass", "label": "前组蓝宝石镜片与滤镜环", "glb": "/models/dslr/lensFrontGlass.glb", "explode": [0, 0, 2.58] },
+        { "id": "pentaprismUnit", "label": "实心玻璃五棱镜与对焦屏", "glb": "/models/dslr/pentaprismUnit.glb", "explode": [0, 0.92, 0] },
+        { "id": "topCoverFlash", "label": "机顶盖与弹出式闪光灯", "glb": "/models/dslr/topCoverFlash.glb", "explode": [0, 1.62, 0] },
+        { "id": "shutterUnit", "label": "焦平面金属快门帘幕", "glb": "/models/dslr/shutterUnit.glb", "explode": [0, 0, -0.58] },
+        { "id": "sensorModule", "label": "APS-C CMOS 感光模组", "glb": "/models/dslr/sensorModule.glb", "explode": [0, 0, -1.06] },
+        { "id": "sensorShieldFrame", "label": "CMOS 银色金属压框", "glb": "/models/dslr/sensorShieldFrame.glb", "explode": [0, 0, -1.46] },
+        { "id": "mainLogicBoard", "label": "DIGIC 主控绿板与橙排线", "glb": "/models/dslr/mainLogicBoard.glb", "explode": [0, 0, -1.94] },
+        { "id": "lcdModule", "label": "独立背部 LCD 液晶屏", "glb": "/models/dslr/lcdModule.glb", "explode": [0, 0, -2.42] },
+        { "id": "backDoor", "label": "背部后壳与操控按键", "glb": "/models/dslr/backDoor.glb", "explode": [0, 0, -2.92] },
+        { "id": "powerBoard", "label": "DC-DC 电源与高压闪光电容", "glb": "/models/dslr/powerBoard.glb", "explode": [-1.28, 0, 0] },
+        { "id": "mirrorDriveMotor", "label": "快门/反光板马达齿轮箱", "glb": "/models/dslr/mirrorDriveMotor.glb", "explode": [1.22, 0, 0] },
+        { "id": "cameraBattery", "label": "握柄锂电电池", "glb": "/models/dslr/cameraBattery.glb", "explode": [0, -0.76, 0] },
+        { "id": "bottomPlate", "label": "底部银色底板", "glb": "/models/dslr/bottomPlate.glb", "explode": [0, -1.36, 0] }
+      ]
+    }
+  ],
+  "models": [
+    {
+      "id": "chassis",
+      "name": "空壳中框（含无线线圈）",
+      "shortName": "空壳中框",
+      "glb": "/models/iphone8/chassis.glb",
+      "refImage": "/ref-parts/chassis.png",
+      "source": "Blender 5.3 精建",
+      "sourceType": "blender",
+      "targetFaces": 4000,
+      "note": "香槟金圆角铝合金外框（1.62×3.22）+ 内部精准开槽 + 铜质无线充电线圈贴图"
+    },
+    {
+      "id": "screenCracked",
+      "name": "蜘蛛网碎屏总成",
+      "shortName": "碎屏总成",
+      "glb": "/models/iphone8/screenCracked.glb",
+      "refImage": "/ref-parts/screenCracked.png",
+      "source": "Blender 5.3 精建",
+      "sourceType": "blender",
+      "targetFaces": 4000,
+      "note": "精准嵌套中框（1.58×3.16）+ 磨砂金属 Home 键 + 蜘蛛网裂痕贴图"
+    },
+    {
+      "id": "screenNew",
+      "name": "全新原彩屏总成",
+      "shortName": "全新屏总成",
+      "glb": "/models/iphone8/screenNew.glb",
+      "refImage": "/ref-parts/screenCracked.png",
+      "source": "Blender 5.3 精建",
+      "sourceType": "blender",
+      "targetFaces": 4000,
+      "note": "与碎屏总成完全一致的 2.5D 圆角工业结构（1.58×3.16）+ 无裂痕全新黑玻璃 LCD 贴图"
+    },
+    {
+      "id": "logicBoard",
+      "name": "Apple A11 仿生主板",
+      "shortName": "A11 主板",
+      "glb": "/models/iphone8/logicBoard.glb",
+      "refImage": "/ref-parts/logicBoard.png",
+      "source": "Blender 5.3 精建",
+      "sourceType": "blender",
+      "targetFaces": 6000,
+      "note": "L 型翡翠绿 PCB + 4 块圆角银色屏蔽罩 + A11 芯片 + 3 个金色 FPC + 7 组大块贴片 + 2 个真通孔"
+    },
+    {
+      "id": "batteryOld",
+      "name": "鼓包旧 1821mAh 电池",
+      "shortName": "鼓包旧电池",
+      "glb": "/models/iphone8/batteryOld.glb",
+      "refImage": "/ref-parts/batteryOld.png",
+      "source": "Aholo3D G1-Turbo",
+      "sourceType": "ai",
+      "targetFaces": 15000,
+      "note": "保留 Aholo3D 生成的鼓胀软包电池造型 + 暖橙警示带 + FPC 排线"
+    },
+    {
+      "id": "batteryNew",
+      "name": "全新平整替换电池",
+      "shortName": "全新电池",
+      "glb": "/models/iphone8/batteryNew.glb",
+      "refImage": "/ref-parts/batteryNew.png",
+      "source": "Blender 5.3 精建",
+      "sourceType": "blender",
+      "targetFaces": 1500,
+      "note": "精准适配左侧电池槽（0.72×1.54）+ 莫兰迪绿平整电芯 + 蓝灰端盖 + FPC 排线"
+    },
+    {
+      "id": "tapticEngine",
+      "name": "Taptic Engine 线性马达",
+      "shortName": "线性马达",
+      "glb": "/models/iphone8/tapticEngine.glb",
+      "refImage": "/ref-parts/tapticEngine.png",
+      "source": "Blender 5.3 精建",
+      "sourceType": "blender",
+      "targetFaces": 2500,
+      "note": "冷银阶梯铝块（0.82×0.34）+ 双圆角带孔螺丝耳 + 排线尾"
+    },
+    {
+      "id": "cameraModule",
+      "name": "1200 万像素后置摄像头",
+      "shortName": "后置摄像头",
+      "glb": "/models/iphone8/cameraModule.glb",
+      "refImage": "/ref-parts/cameraModule.png",
+      "source": "Blender 5.3 精建",
+      "sourceType": "blender",
+      "targetFaces": 3000,
+      "note": "精准对位左上镜头孔（0.40×0.40）+ 多环蓝宝石曲面镜片 + 弯折排线"
+    },
+    {
+      "id": "connectorBracket",
+      "name": "排线金属屏蔽挡板",
+      "shortName": "排线挡板",
+      "glb": "/models/iphone8/connectorBracket.glb",
+      "refImage": "/ref-parts/connectorBracket.png",
+      "source": "Blender 5.3 精建",
+      "sourceType": "blender",
+      "targetFaces": 2500,
+      "note": "4 角真通孔拉丝银压片（0.44×0.56）+ 2 条冲压加强筋 + 侧边卡耳"
+    }
+  ]
+}

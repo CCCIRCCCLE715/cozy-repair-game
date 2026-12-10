@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <title>街角修机铺 · iPhone 8 3D 翻新工作台</title>
+    <script type="module" crossorigin src="./assets/main-ChWWFaI4.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/modulepreload-polyfill-B5Qt9EMX.js">
+    <link rel="modulepreload" crossorigin href="./assets/GLTFLoader-CQSk7Vfm.js">
+    <link rel="modulepreload" crossorigin href="./assets/uvSterilize3D-Bfco9HPi.js">
+    <link rel="modulepreload" crossorigin href="./assets/asmrAudio-BR1lqqKS.js">
+    <link rel="stylesheet" crossorigin href="./assets/uvSterilize3D-D6VAJdtj.css">
+  </head>
+  <body>
+    <div class="stage-shell">
+      <div class="phone-viewport" id="viewport">
+        <!-- Three.js WebGL Canvas -->
+        <canvas id="repair-canvas"></canvas>
+
+        <!-- Top Spiral Notepad HUD (matches Feishu UI design) -->
+        <header class="notepad-hud" aria-live="polite">
+          <div class="notepad-card">
+            <div class="notepad-holes" aria-hidden="true">
+              <span></span><span></span><span></span><span></span>
+            </div>
+            <div class="notepad-body">
+              <div class="level-switcher" id="level-switcher" role="tablist" aria-label="选择关卡">
+                <button class="level-tab is-active" data-level="1" type="button" role="tab">1 手机</button>
+                <button class="level-tab" data-level="2" type="button" role="tab">2 手电</button>
+                <button class="level-tab" data-level="3" type="button" role="tab">3 单反</button>
+              </div>
+              <div class="notepad-top-row">
+                <h1 class="notepad-title" id="notepad-title">旧手机修复</h1>
+                <span class="device-tag" id="device-tag">iPhone 8</span>
+              </div>
+              <div class="notepad-stage-row">
+                <span class="stage-text" id="stage-text">拆解 0/4</span>
+                <span class="stage-sub" id="stage-sub">先拧下底部与支架螺丝</span>
+              </div>
+              <div class="progress-track" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+                <div class="progress-fill" id="progress-fill"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="hud-actions">
+            <button class="icon-btn" id="btn-sound" title="开关音效" aria-label="开关音效">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+                <path class="sound-wave" d="M15.54 8.46a5 5 0 0 1 0 7.07"></path>
+                <path class="sound-wave" d="M19.07 4.93a10 10 0 0 1 0 14.14"></path>
+              </svg>
+            </button>
+            <button class="icon-btn" id="btn-level" title="回正手机视角" aria-label="回正手机视角">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="9"></circle>
+                <line x1="12" y1="3" x2="12" y2="7"></line>
+                <line x1="12" y1="17" x2="12" y2="21"></line>
+                <line x1="3" y1="12" x2="7" y2="12"></line>
+                <line x1="17" y1="12" x2="21" y2="12"></line>
+              </svg>
+            </button>
+            <button class="icon-btn" id="btn-reset" title="重新开始" aria-label="重新开始">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"></path>
+                <path d="M3 3v5h5"></path>
+              </svg>
+            </button>
+          </div>
+        </header>
+
+        <!-- Teardown Pitfall Tip Pill & Expandable Card (matches 3rd Feishu UI mockup) -->
+        <div class="tip-anchor" id="tip-anchor" data-visible="false">
+          <button class="tip-pill" id="tip-pill" type="button">
+            <span class="tip-icon" id="tip-icon">⚡</span>
+            <span class="tip-pill-text" id="tip-pill-text">先断电池电源排线</span>
+            <span class="tip-chevron" aria-hidden="true">▾</span>
+          </button>
+          <div class="tip-card" id="tip-card" data-open="false">
+            <div class="tip-card-header">
+              <span class="tip-badge" id="tip-badge">拆机避坑提示</span>
+              <span class="tip-part-name" id="tip-part-name">电池 FPC 排线</span>
+            </div>
+            <p class="tip-card-body" id="tip-card-body"></p>
+          </div>
+        </div>
+
+        <!-- Subtle Contextual Action Prompt -->
+        <div class="action-hint" id="action-hint" data-visible="true">
+          <span class="hint-dot"></span>
+          <span id="action-hint-text">点击高亮螺丝，拧下并吸入磁吸托盘</span>
+        </div>
+
+        <!-- Hold-to-Power-On Interactive Ring (Final Step) -->
+        <div class="power-overlay" id="power-overlay" data-visible="false">
+          <button class="power-hold-btn" id="power-hold-btn" type="button">
+            <svg class="power-ring" viewBox="0 0 96 96">
+              <circle class="power-ring-bg" cx="48" cy="48" r="42" />
+              <circle class="power-ring-fg" id="power-ring-fg" cx="48" cy="48" r="42" />
+            </svg>
+            <span class="power-icon">⏻</span>
+          </button>
+          <span class="power-label" id="power-label">长按开机测试</span>
+        </div>
+
+        <!-- UV Sterilizer CTA (Level 2 & 3 optical/battery/PCB disinfection) -->
+        <div class="uv-bar" id="uv-bar" data-visible="false">
+          <button class="uv-btn" id="btn-uv" type="button">✦ 启动紫外线消毒器</button>
+        </div>
+
+        <!-- Completion CTA Button (matches 4th Feishu UI mockup) -->
+        <div class="complete-bar" id="complete-bar" data-visible="false">
+          <button class="next-btn" id="btn-next" type="button">修下一台</button>
+        </div>
+
+        <!-- Confetti Fireworks Overlay -->
+        <canvas class="confetti-canvas" id="confetti-canvas"></canvas>
+
+        <!-- Level Clear "完美修复" Victory Modal -->
+        <div class="victory-modal" id="victory-modal" data-visible="false" role="dialog" aria-modal="true">
+          <div class="victory-card">
+            <div class="victory-stars" aria-hidden="true">★ ★ ★</div>
+            <h2 class="victory-title">完美修复</h2>
+            <p class="victory-device" id="victory-device">iPhone 8 · 深度翻新完成</p>
+            <div class="victory-timer-box">
+              <span class="victory-timer-label">本次修复用时</span>
+              <span class="victory-timer-val" id="victory-time">00:00</span>
+            </div>
+            <div class="victory-actions">
+              <button class="victory-btn is-secondary" id="btn-victory-retry" type="button">重试</button>
+              <button class="victory-btn is-primary" id="btn-victory-next" type="button">下一关</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Toast feedback for safety warnings -->
+        <div class="safety-toast" id="safety-toast" data-visible="false" role="alert">
+          <span class="toast-icon">⚠️</span>
+          <span id="safety-toast-text"></span>
+        </div>
+      </div>
+    </div>
+
+  </body>
+</html>

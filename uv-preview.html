@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <title>3D 紫外线消毒关卡 · 独立体验版</title>
+    <style>
+      #uv-canvas {
+        display: block;
+        width: 100%;
+        height: 100%;
+      }
+      .uv-preview-bar {
+        position: absolute;
+        top: 12px;
+        left: 50%;
+        transform: translateX(-50%);
+        z-index: 60;
+        display: flex;
+        gap: 6px;
+        background: rgba(18, 26, 40, 0.88);
+        border: 1px solid rgba(196, 165, 255, 0.45);
+        padding: 4px;
+        border-radius: 999px;
+      }
+      .uv-tab {
+        border: none;
+        background: transparent;
+        color: #d8c8ff;
+        font-size: 11.5px;
+        font-weight: 700;
+        padding: 5px 12px;
+        border-radius: 999px;
+        cursor: pointer;
+        white-space: nowrap;
+      }
+      .uv-tab.is-active {
+        background: #7c3aed;
+        color: #ffffff;
+      }
+    </style>
+    <script type="module" crossorigin src="./assets/uvPreview-IawjCfu-.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/modulepreload-polyfill-B5Qt9EMX.js">
+    <link rel="modulepreload" crossorigin href="./assets/GLTFLoader-CQSk7Vfm.js">
+    <link rel="modulepreload" crossorigin href="./assets/uvSterilize3D-Bfco9HPi.js">
+    <link rel="modulepreload" crossorigin href="./assets/asmrAudio-BR1lqqKS.js">
+    <link rel="stylesheet" crossorigin href="./assets/uvSterilize3D-D6VAJdtj.css">
+  </head>
+  <body>
+    <div class="stage-shell">
+      <div class="phone-viewport" id="viewport">
+        <canvas id="uv-canvas"></canvas>
+        <div class="uv-preview-bar" id="uv-tabs">
+          <button class="uv-tab is-active" data-key="iphone8">1 手机 · 2 点</button>
+          <button class="uv-tab" data-key="spotlight">2 手电 · 4 点</button>
+          <button class="uv-tab" data-key="dslr">3 单反 · 6 点</button>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

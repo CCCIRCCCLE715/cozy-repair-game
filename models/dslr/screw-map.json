@@ -1,0 +1,656 @@
+{
+  "totalScrews": 31,
+  "screws": [
+    {
+      "partId": "backDoor",
+      "group": "backDoor",
+      "index": 0,
+      "radius": 0.0204,
+      "blenderPos": [
+        -0.46,
+        0.38,
+        0.39
+      ],
+      "gltfPos": [
+        -0.46,
+        0.39,
+        -0.38
+      ],
+      "gltfAxis": [
+        0,
+        0,
+        -1
+      ]
+    },
+    {
+      "partId": "backDoor",
+      "group": "backDoor",
+      "index": 1,
+      "radius": 0.0204,
+      "blenderPos": [
+        0.22,
+        0.38,
+        0.39
+      ],
+      "gltfPos": [
+        0.22,
+        0.39,
+        -0.38
+      ],
+      "gltfAxis": [
+        0,
+        0,
+        -1
+      ]
+    },
+    {
+      "partId": "backDoor",
+      "group": "backDoor",
+      "index": 2,
+      "radius": 0.0204,
+      "blenderPos": [
+        -0.46,
+        0.38,
+        -0.41
+      ],
+      "gltfPos": [
+        -0.46,
+        -0.41,
+        -0.38
+      ],
+      "gltfAxis": [
+        0,
+        0,
+        -1
+      ]
+    },
+    {
+      "partId": "backDoor",
+      "group": "backDoor",
+      "index": 3,
+      "radius": 0.0204,
+      "blenderPos": [
+        0.22,
+        0.38,
+        -0.41
+      ],
+      "gltfPos": [
+        0.22,
+        -0.41,
+        -0.38
+      ],
+      "gltfAxis": [
+        0,
+        0,
+        -1
+      ]
+    },
+    {
+      "partId": "bottomPlate",
+      "group": "bottomPlate",
+      "index": 0,
+      "radius": 0.0221,
+      "blenderPos": [
+        -0.52,
+        -0.18,
+        -0.55
+      ],
+      "gltfPos": [
+        -0.52,
+        -0.55,
+        0.18
+      ],
+      "gltfAxis": [
+        0,
+        -1,
+        0
+      ]
+    },
+    {
+      "partId": "bottomPlate",
+      "group": "bottomPlate",
+      "index": 1,
+      "radius": 0.0221,
+      "blenderPos": [
+        -0.52,
+        0.22,
+        -0.55
+      ],
+      "gltfPos": [
+        -0.52,
+        -0.55,
+        -0.22
+      ],
+      "gltfAxis": [
+        0,
+        -1,
+        0
+      ]
+    },
+    {
+      "partId": "bottomPlate",
+      "group": "bottomPlate",
+      "index": 2,
+      "radius": 0.0221,
+      "blenderPos": [
+        0.22,
+        -0.18,
+        -0.55
+      ],
+      "gltfPos": [
+        0.22,
+        -0.55,
+        0.18
+      ],
+      "gltfAxis": [
+        0,
+        -1,
+        0
+      ]
+    },
+    {
+      "partId": "bottomPlate",
+      "group": "bottomPlate",
+      "index": 3,
+      "radius": 0.0221,
+      "blenderPos": [
+        0.22,
+        0.22,
+        -0.55
+      ],
+      "gltfPos": [
+        0.22,
+        -0.55,
+        -0.22
+      ],
+      "gltfAxis": [
+        0,
+        -1,
+        0
+      ]
+    },
+    {
+      "partId": "topCoverFlash",
+      "group": "topCoverFlash",
+      "index": 0,
+      "radius": 0.0221,
+      "blenderPos": [
+        -0.62,
+        -0.14,
+        0.57
+      ],
+      "gltfPos": [
+        -0.62,
+        0.57,
+        0.14
+      ],
+      "gltfAxis": [
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "partId": "topCoverFlash",
+      "group": "topCoverFlash",
+      "index": 1,
+      "radius": 0.0221,
+      "blenderPos": [
+        0.62,
+        0.16,
+        0.57
+      ],
+      "gltfPos": [
+        0.62,
+        0.57,
+        -0.16
+      ],
+      "gltfAxis": [
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "partId": "frontShell",
+      "group": "frontShell",
+      "index": 0,
+      "radius": 0.0221,
+      "blenderPos": [
+        -0.44,
+        -0.32,
+        0.38
+      ],
+      "gltfPos": [
+        -0.44,
+        0.38,
+        0.32
+      ],
+      "gltfAxis": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "partId": "frontShell",
+      "group": "frontShell",
+      "index": 1,
+      "radius": 0.0221,
+      "blenderPos": [
+        0.24,
+        -0.32,
+        0.38
+      ],
+      "gltfPos": [
+        0.24,
+        0.38,
+        0.32
+      ],
+      "gltfAxis": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "partId": "frontShell",
+      "group": "frontShell",
+      "index": 2,
+      "radius": 0.0221,
+      "blenderPos": [
+        -0.44,
+        -0.32,
+        -0.38
+      ],
+      "gltfPos": [
+        -0.44,
+        -0.38,
+        0.32
+      ],
+      "gltfAxis": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "partId": "frontShell",
+      "group": "frontShell",
+      "index": 3,
+      "radius": 0.0221,
+      "blenderPos": [
+        0.24,
+        -0.32,
+        -0.38
+      ],
+      "gltfPos": [
+        0.24,
+        -0.38,
+        0.32
+      ],
+      "gltfAxis": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "partId": "mainLogicBoard",
+      "group": "mainLogicBoard",
+      "index": 0,
+      "radius": 0.0221,
+      "blenderPos": [
+        -0.6,
+        0.258,
+        0.26
+      ],
+      "gltfPos": [
+        -0.6,
+        0.26,
+        -0.258
+      ],
+      "gltfAxis": [
+        0,
+        0,
+        -1
+      ]
+    },
+    {
+      "partId": "mainLogicBoard",
+      "group": "mainLogicBoard",
+      "index": 1,
+      "radius": 0.0221,
+      "blenderPos": [
+        0.4,
+        0.258,
+        0.26
+      ],
+      "gltfPos": [
+        0.4,
+        0.26,
+        -0.258
+      ],
+      "gltfAxis": [
+        0,
+        0,
+        -1
+      ]
+    },
+    {
+      "partId": "mainLogicBoard",
+      "group": "mainLogicBoard",
+      "index": 2,
+      "radius": 0.0221,
+      "blenderPos": [
+        -0.6,
+        0.258,
+        -0.3
+      ],
+      "gltfPos": [
+        -0.6,
+        -0.3,
+        -0.258
+      ],
+      "gltfAxis": [
+        0,
+        0,
+        -1
+      ]
+    },
+    {
+      "partId": "mainLogicBoard",
+      "group": "mainLogicBoard",
+      "index": 3,
+      "radius": 0.0221,
+      "blenderPos": [
+        0.18,
+        0.258,
+        -0.3
+      ],
+      "gltfPos": [
+        0.18,
+        -0.3,
+        -0.258
+      ],
+      "gltfAxis": [
+        0,
+        0,
+        -1
+      ]
+    },
+    {
+      "partId": "sensorShieldFrame",
+      "group": "sensorShieldFrame",
+      "index": 0,
+      "radius": 0.0204,
+      "blenderPos": [
+        -0.35,
+        0.202,
+        0.19
+      ],
+      "gltfPos": [
+        -0.35,
+        0.19,
+        -0.202
+      ],
+      "gltfAxis": [
+        0,
+        0,
+        -1
+      ]
+    },
+    {
+      "partId": "sensorShieldFrame",
+      "group": "sensorShieldFrame",
+      "index": 1,
+      "radius": 0.0204,
+      "blenderPos": [
+        0.23,
+        0.202,
+        0.19
+      ],
+      "gltfPos": [
+        0.23,
+        0.19,
+        -0.202
+      ],
+      "gltfAxis": [
+        0,
+        0,
+        -1
+      ]
+    },
+    {
+      "partId": "sensorShieldFrame",
+      "group": "sensorShieldFrame",
+      "index": 2,
+      "radius": 0.0204,
+      "blenderPos": [
+        -0.35,
+        0.202,
+        -0.23
+      ],
+      "gltfPos": [
+        -0.35,
+        -0.23,
+        -0.202
+      ],
+      "gltfAxis": [
+        0,
+        0,
+        -1
+      ]
+    },
+    {
+      "partId": "sensorShieldFrame",
+      "group": "sensorShieldFrame",
+      "index": 3,
+      "radius": 0.0204,
+      "blenderPos": [
+        0.23,
+        0.202,
+        -0.23
+      ],
+      "gltfPos": [
+        0.23,
+        -0.23,
+        -0.202
+      ],
+      "gltfAxis": [
+        0,
+        0,
+        -1
+      ]
+    },
+    {
+      "partId": "sensorModule",
+      "group": "sensorModule",
+      "index": 0,
+      "radius": 0.0187,
+      "blenderPos": [
+        -0.33,
+        0.18,
+        0.17
+      ],
+      "gltfPos": [
+        -0.33,
+        0.17,
+        -0.18
+      ],
+      "gltfAxis": [
+        0,
+        0,
+        -1
+      ]
+    },
+    {
+      "partId": "sensorModule",
+      "group": "sensorModule",
+      "index": 1,
+      "radius": 0.0187,
+      "blenderPos": [
+        0.21,
+        0.18,
+        0.17
+      ],
+      "gltfPos": [
+        0.21,
+        0.17,
+        -0.18
+      ],
+      "gltfAxis": [
+        0,
+        0,
+        -1
+      ]
+    },
+    {
+      "partId": "sensorModule",
+      "group": "sensorModule",
+      "index": 2,
+      "radius": 0.0187,
+      "blenderPos": [
+        -0.06,
+        0.18,
+        -0.22
+      ],
+      "gltfPos": [
+        -0.06,
+        -0.22,
+        -0.18
+      ],
+      "gltfAxis": [
+        0,
+        0,
+        -1
+      ]
+    },
+    {
+      "partId": "powerBoard",
+      "group": "powerBoard",
+      "index": 0,
+      "radius": 0.0204,
+      "blenderPos": [
+        -0.598,
+        0.12,
+        0.2
+      ],
+      "gltfPos": [
+        -0.598,
+        0.2,
+        -0.12
+      ],
+      "gltfAxis": [
+        -1,
+        0,
+        0
+      ]
+    },
+    {
+      "partId": "powerBoard",
+      "group": "powerBoard",
+      "index": 1,
+      "radius": 0.0204,
+      "blenderPos": [
+        -0.598,
+        0.12,
+        -0.28
+      ],
+      "gltfPos": [
+        -0.598,
+        -0.28,
+        -0.12
+      ],
+      "gltfAxis": [
+        -1,
+        0,
+        0
+      ]
+    },
+    {
+      "partId": "lensMountGroup",
+      "group": "lensMountGroup",
+      "index": 0,
+      "radius": 0.0187,
+      "blenderPos": [
+        0.184,
+        -0.56,
+        0.224
+      ],
+      "gltfPos": [
+        0.184,
+        0.224,
+        0.56
+      ],
+      "gltfAxis": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "partId": "lensMountGroup",
+      "group": "lensMountGroup",
+      "index": 1,
+      "radius": 0.0187,
+      "blenderPos": [
+        -0.304,
+        -0.56,
+        0.224
+      ],
+      "gltfPos": [
+        -0.304,
+        0.224,
+        0.56
+      ],
+      "gltfAxis": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "partId": "lensMountGroup",
+      "group": "lensMountGroup",
+      "index": 2,
+      "radius": 0.0187,
+      "blenderPos": [
+        -0.304,
+        -0.56,
+        -0.264
+      ],
+      "gltfPos": [
+        -0.304,
+        -0.264,
+        0.56
+      ],
+      "gltfAxis": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "partId": "lensMountGroup",
+      "group": "lensMountGroup",
+      "index": 3,
+      "radius": 0.0187,
+      "blenderPos": [
+        0.184,
+        -0.56,
+        -0.264
+      ],
+      "gltfPos": [
+        0.184,
+        -0.264,
+        0.56
+      ],
+      "gltfAxis": [
+        0,
+        0,
+        1
+      ]
+    }
+  ]
+}

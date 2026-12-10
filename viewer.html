@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>3D 零件检视台 · iPhone 8 翻新模型库</title>
+    <script type="module" crossorigin src="./assets/viewer-Dlok6R7m.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/modulepreload-polyfill-B5Qt9EMX.js">
+    <link rel="modulepreload" crossorigin href="./assets/GLTFLoader-CQSk7Vfm.js">
+    <link rel="stylesheet" crossorigin href="./assets/viewer-B_TzomGF.css">
+  </head>
+  <body>
+    <div class="inspector-app">
+      <!-- Left Sidebar: Model Catalog -->
+      <aside class="sidebar">
+        <div class="sidebar-header">
+          <div>
+            <h1 class="brand-title">3D 零件检视台</h1>
+            <p class="brand-sub" id="manifest-meta">iPhone 8 翻新模型库 · 8 件</p>
+          </div>
+          <a class="back-link" href="/" title="返回修手机游戏">修机工作台 →</a>
+        </div>
+
+        <div class="model-list" id="model-list" role="listbox" aria-label="3D 零件列表"></div>
+
+        <div class="sidebar-footer">
+          <div class="controls-legend">
+            <span>左键拖拽：360° 旋转</span>
+            <span>滚轮 / 双指：放大缩小</span>
+            <span>右键拖拽：平移视角</span>
+          </div>
+        </div>
+      </aside>
+
+      <!-- Main 3D Inspection Stage -->
+      <main class="stage-area">
+        <canvas id="viewer-canvas"></canvas>
+
+        <!-- Top Floating Part Info & Live Mesh Metrics -->
+        <header class="stage-topbar">
+          <div class="part-summary">
+            <div class="part-title-row">
+              <h2 class="part-title" id="current-name">加载中...</h2>
+              <span class="source-badge" id="current-source">Aholo3D</span>
+            </div>
+            <p class="part-note" id="current-note"></p>
+          </div>
+
+          <div class="metrics-strip" id="metrics-strip">
+            <div class="metric-item">
+              <span class="metric-label">实际三角面</span>
+              <span class="metric-val" id="m-tris">—</span>
+            </div>
+            <div class="metric-item">
+              <span class="metric-label">顶点数</span>
+              <span class="metric-val" id="m-verts">—</span>
+            </div>
+            <div class="metric-item">
+              <span class="metric-label">文件体积</span>
+              <span class="metric-val" id="m-size">—</span>
+            </div>
+            <div class="metric-item">
+              <span class="metric-label">长宽高比例</span>
+              <span class="metric-val" id="m-ratio">—</span>
+            </div>
+          </div>
+        </header>
+
+        <!-- Side Reference Image Comparison Card -->
+        <aside class="ref-panel" id="ref-panel" data-open="true">
+          <div class="ref-panel-head">
+            <span>对照参考图</span>
+            <button class="ref-close-btn" id="btn-close-ref" type="button" aria-label="收起参考图">✕</button>
+          </div>
+          <div class="ref-img-wrap">
+            <img id="ref-img" alt="零件参考图" />
+          </div>
+        </aside>
+
+        <!-- Loading Indicator -->
+        <div class="loading-pill" id="loading-pill" data-visible="false">
+          <span class="spinner"></span>
+          <span>正在加载 GLB 模型...</span>
+        </div>
+
+        <!-- Gold Exploded-View Progress Dock (Visible in Whole-Assembly Mode) -->
+        <div class="explode-dock" id="explode-dock" data-visible="false">
+          <div class="explode-head">
+            <span class="explode-title">✨ 爆炸图进度</span>
+            <span class="explode-pct" id="explode-pct">0% · 严丝合缝</span>
+          </div>
+          <div class="explode-controls">
+            <button class="explode-chip" id="btn-explode-merge" type="button">合拢 0%</button>
+            <input
+              type="range"
+              id="explode-slider"
+              class="gold-slider"
+              min="0"
+              max="100"
+              step="0.5"
+              value="0"
+              aria-label="爆炸图展开进度"
+            />
+            <button class="explode-chip" id="btn-explode-full" type="button">展开 100%</button>
+            <button class="explode-chip explode-chip-gold" id="btn-explode-play" type="button">▶ 自动演示</button>
+          </div>
+        </div>
+
+        <!-- Bottom Floating Inspection Toolbar -->
+        <div class="toolbar">
+          <div class="tool-group">
+            <button class="tool-btn" data-cam="iso" type="button">3/4 视角</button>
+            <button class="tool-btn" data-cam="top" type="button">正俯视</button>
+            <button class="tool-btn" data-cam="bottom" type="button">底面</button>
+            <button class="tool-btn" data-cam="side" type="button">侧视</button>
+          </div>
+
+          <div class="tool-divider"></div>
+
+          <div class="tool-group">
+            <button class="tool-btn is-active" id="btn-rotate" type="button">自动旋转</button>
+            <button class="tool-btn" id="btn-wireframe" type="button">线框检查</button>
+            <button class="tool-btn is-active" id="btn-ref" type="button">参考图对照</button>
+          </div>
+
+          <div class="tool-divider"></div>
+
+          <div class="tool-group">
+            <button class="tool-btn is-active" data-bg="light" type="button">明亮棚拍</button>
+            <button class="tool-btn" data-bg="neutral" type="button">中性灰</button>
+            <button class="tool-btn" data-bg="dark" type="button">暗底对比</button>
+          </div>
+
+          <div class="tool-divider"></div>
+
+          <button class="tool-btn tool-btn-accent" id="btn-reload" type="button" title="从磁盘重新读取最新 GLB">↻ 重载模型</button>
+        </div>
+      </main>
+    </div>
+
+  </body>
+</html>
